@@ -1,0 +1,8 @@
+[{a,b,c},{d,e,f},{g,h,i},{s.f,g},{w,r,k}] =read and display using loop
+
+[{"key":"jan"},{"key":"feb"},{"key":"mar"}]
+
+[{"key1":"jan"},{"key2":"feb"},{"key3":"mar"}]
+
+[{"key":1},{"key":2},{"key":3}]
+
